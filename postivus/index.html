@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Postivus</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5/themes.css" rel="stylesheet" type="text/css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            /* border: 1px solid red;  */
+            font-family: "Space Grotesk", sans-serif;
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="flex justify-between px-25 pt-19 gap-10 items-center">
+        <h1><img src="./images/Icon.svg" alt=""></h1>
+        <div class="hidden md:flex gap-5 items-center">
+            <ul class="flex gap-10 flex-wrap text-xl justify-between">
+                <li>About us</li>
+                <li>Services</li>
+                <li>Use cases</li>
+                <li>Pricing</li>
+                <li>Blog</li>
+            </ul>
+            <button class="btn btn-outline rounded-2xl px-5 py-9">Request a quote</button>
+        </div>
+        <div class="md:hidden"><img src="./images/Burger-menu-icon.svg" alt=""></div>
+    </nav>
+    <div class="mx-auto md:mx-25 my-25 md:my-0">
+        <div class="hero min-h-screen ">
+            <div class="hero-content flex-col lg:flex-row-reverse md:p-0">
+                <div class="w-[50%] md:flex justify-center md:justify-end hidden">
+                    <img src="./images/Illustration.svg" class="max-w-sm text-right" />
+                </div>
+                <div class="w-[50%] flex justify-start">
+                    <div class="text-left">
+                        <h1 class="text-5xl text-left">Navigating the digital landscape for success</h1>
+                        <img src="./images/Illustration.svg" class="max-w-sm text-right md:hidden" />
+                        <p class="py-9 text-xl">
+                            Our digital marketing agency helps businesses grow and succeed online through a range of
+                            services including SEO, PPC, social media marketing, and content creation.
+                        </p>
+                        <button class="btn btn-neutral rounded-2xl px-5 py-9 w-[100%] md:w-[auto]">Book a consultation</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- company logos -->
+    <div class="flex flex-wrap md:mx-25 gap-10 mb-38 justify-between md:justify-around flex-col md:flex-row">
+        <div class="flex md:justify-between gap-25 justify-start">
+            <div class="flex justify-center">
+                <img src="./images/amazon.svg" alt="">
+            </div>
+            <div class="flex justify-center">
+                <img src="./images/dribble.svg" alt="">
+            </div>
+            <div class="flex justify-center">
+                <img src="./images/hubspot.svg" alt="">
+            </div>
+        </div>
+        <div class="flex md:justify-between justify-end gap-25">
+            <div class="flex justify-center">
+                <img src="./images/notion.svg" alt="">
+            </div>
+            <div class="flex justify-center">
+                <img src="./images/netflix.svg" alt="">
+            </div>
+            <div class="flex justify-center">
+                <img src="./images/zoom.svg" alt="">
+            </div>
+        </div>
+    </div>
+    <!-- Case Studies -->
+     <div class="flex ">
+        <h1 class="text-xl font-bold bg-[#B9FF66] mx-30">Case Studies</h1>
+        <p class="max-w-100">Explore Real-Life Examples of Our Proven Digital Marketing Success through Our Case Studies</p>
+     </div>
+</body>
+
+</html>
